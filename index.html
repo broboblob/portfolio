@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manuel Muller - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;700;800&family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="view-home">
+    <div class="app-layout">
+      <button class="theme-toggle" id="themeBtn" aria-label="Toggle theme">
+        <svg
+          class="sun-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="12" cy="12" r="4"></circle>
+          <path
+            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+          ></path>
+        </svg>
+        <svg
+          class="moon-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"></path>
+        </svg>
+      </button>
+
+      <header class="brand-header">
+        <button class="brand-logo-button" id="brandDockHome" type="button" aria-label="Back to home">
+          <img class="brand-logo" src="Manuel Muller logo 2026.svg" alt="Manuel Muller" />
+        </button>
+      </header>
+
+      <section class="home-hero" aria-labelledby="homeHeroTitle">
+        <span class="home-hero-mark" aria-hidden="true">“</span>
+        <h1 id="homeHeroTitle" class="home-hero-statement">
+          <span>According to portfolio standards,</span>
+          <span>here is where I should tell you that</span>
+          <span>I craft delightful digital experiences</span>
+          <span>with passion and empathy.</span>
+        </h1>
+        <span class="home-hero-mark home-hero-mark-end" aria-hidden="true">”</span>
+        <p class="home-hero-action">Check my work <span aria-hidden="true">↓</span></p>
+      </section>
+
+      <main class="main-content-container" aria-live="polite">
+        <section class="content-view work-view" id="workView">
+          <div class="section-kicker">Selected Work</div>
+          <h1 class="section-title">Four UX projects, one clear shelf.</h1>
+          <div class="project-grid">
+            <article class="project-card">
+              <span class="project-index">01</span>
+              <h2>Shopping cart redesign</h2>
+              <p>Reimagine the e-commerce cart flow to reduce hesitation and support conversion.</p>
+            </article>
+            <article class="project-card">
+              <span class="project-index">02</span>
+              <h2>Design system for scale</h2>
+              <p>Build reusable foundations for product teams moving from bespoke screens to a shared language.</p>
+            </article>
+            <article class="project-card">
+              <span class="project-index">03</span>
+              <h2>Mobile SaaS interactions</h2>
+              <p>Shape compact, fast interactions for complex workflows on small screens.</p>
+            </article>
+            <article class="project-card">
+              <span class="project-index">04</span>
+              <h2>Digital experience story</h2>
+              <p>Craft a narrative interface around engagement, clarity, and measurable user value.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-view play-view" id="playView">
+          <div class="section-kicker">Play</div>
+          <h1 class="section-title">Experiments, prototypes, and fictional products.</h1>
+          <p class="section-body">
+            A place for interface sketches, coded tools, speculative concepts, game-inspired UX,
+            photography systems, and small ideas that deserve room to move.
+          </p>
+        </section>
+
+        <section class="content-view vision-view" id="visionView">
+          <div class="section-kicker">Vision</div>
+          <h1 class="section-title">I design to make products feel less frustrating.</h1>
+          <p class="section-body">
+            I think my obsession with interfaces started early. My father owned a car scrapyard, and I
+            spent many afternoons exploring the shells of old vehicles, completely absorbed by their
+            interiors. Dashboards, switches, knobs, warning lights, hidden mechanisms: every cabin felt
+            like a small control room waiting to be understood.
+          </p>
+          <p class="section-body">
+            Later, video games turned that curiosity into something broader. I found it remarkable that a
+            whole world could respond through a controller: a few buttons, a screen, and suddenly movement,
+            strategy, memory, emotion, consequence. That sense of interaction still shapes how I look at
+            products today.
+          </p>
+          <p class="section-body">
+            Strategically, I am not here to claim I will make the world a better place. I am just a human
+            being, after all. But life already brings enough problems on its own; products meant to improve
+            everyday life should not create the opposite effect through confusing flows, clumsy interfaces,
+            and unnecessary friction. I would rather help make the world a less frustrating, less
+            frictionful place.
+          </p>
+        </section>
+
+        <section class="content-view blog-view" id="blogView">
+          <div class="section-kicker">Blog</div>
+          <h1 class="section-title">Notes on product, interface craft, and digital culture.</h1>
+          <p class="section-body">
+            Short essays and field notes will live here: product decisions, UX observations,
+            experiments, tools, and design references worth keeping.
+          </p>
+        </section>
+
+        <section class="content-view contact-view" id="contactView">
+          <div class="section-kicker">Contact</div>
+          <h1 class="section-title">Let’s talk about useful, elegant products.</h1>
+          <p class="section-body">
+            For collaborations, product design work, or thoughtful conversations about interfaces,
+            reach out and I will get back to you.
+          </p>
+          <a class="contact-link" href="mailto:hello@manuelmuller.com">hello@manuelmuller.com</a>
+        </section>
+      </main>
+
+      <div class="dock-wrapper">
+        <div class="dock-border"></div>
+        <nav class="dock-container" aria-label="Portfolio sections">
+          <button class="dock-item" type="button" data-view="work">
+            <span class="dock-label">Work</span>
+            <span class="dock-icon" aria-hidden="true">
+              <img src="Pixel icons/Work.png" alt="" />
+            </span>
+          </button>
+          <button class="dock-item" type="button" data-view="play">
+            <span class="dock-label">Play</span>
+            <span class="dock-icon" aria-hidden="true">
+              <img src="Pixel icons/Play.png" alt="" />
+            </span>
+          </button>
+          <button class="dock-item" type="button" data-view="vision">
+            <span class="dock-label">Vision</span>
+            <span class="dock-icon" aria-hidden="true">
+              <img src="Pixel icons/Vision.png" alt="" />
+            </span>
+          </button>
+          <button class="dock-item" type="button" data-view="blog">
+            <span class="dock-label">Blog</span>
+            <span class="dock-icon" aria-hidden="true">
+              <img src="Pixel icons/Blog.png" alt="" />
+            </span>
+          </button>
+          <button class="dock-item" type="button" data-view="contact">
+            <span class="dock-label">Contact</span>
+            <span class="dock-icon" aria-hidden="true">
+              <img src="Pixel icons/Contact.png" alt="" />
+            </span>
+          </button>
+        </nav>
+      </div>
+    </div>
+
+  </body>
+</html>
